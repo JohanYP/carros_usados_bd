@@ -1,1 +1,0 @@
-CREATE DATABASE compra_de_carros
